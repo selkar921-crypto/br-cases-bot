@@ -3,7 +3,7 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, filters, ContextTypes
 
 TOKEN = os.environ.get("BOT_TOKEN", "ВСТАВЬ_ТОКЕН_ЛОКАЛЬНО")
-ADMIN_ID = 8634628933  # <-- ЗАМЕНИ НА СВОЙ TELEGRAM ID (число)
+ADMIN_ID = 8723637191  # <-- ЗАМЕНИ НА СВОЙ TELEGRAM ID (число)
 
 withdraw_requests = {}
 request_counter = 100000
